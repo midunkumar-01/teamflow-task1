@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEAMFLOW || Home</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+	integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+	crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--NAVBAR-->
+<header class="team-navbar">
+    <h2 class="team-logo">TeamFlow</h2>
+    <nav>
+        <a href="home.html" class="active">Home</a>
+        <a href="product.html">Our Product</a>
+        <a href="blog.html">Blog Posts</a>
+    </nav>
+
+    <button class="btn-primary" onclick="showTrialMessage()">Try it Free</button>
+</header>
+
+<section class="team-hero">
+    <div class="team-hero-text">
+        <h1>Teamwork Made Effortless, Achieve Together</h1>
+        <p>
+            Ever struggled with budgets, gathering requirements, or keeping projects on track?
+            TeamFlow handles it all from open charts and task assignment to time tracking and ongoing support. Let's turn chaos into collaboration.
+        </p>
+    </div>
+    <img src="images/Teamwork.jpg" alt="Illustration of teamwork and collaboration">
+</section>
+
+<!--FEATURES-->
+<section class="feature-list">
+    <h2>Product Features in TeamFlow</h2>
+    <ul>
+        <li><i class="fa-solid fa-list-check"></i> Task Management with Team</li>
+        <li><i class="fa-solid fa-diagram-project"></i> Project Planning</li>
+        <li><i class="fa-solid fa-user-plus"></i> Team Collaboration</li>
+        <li><i class="fa-regular fa-alarm-clock"></i> Time Tracking</li>
+        <li><i class="fa-solid fa-hand-holding-hand"></i> Secure Sharing</li>
+        <li><i class="fa-solid fa-chart-line"></i> Report and Analysis</li>
+    </ul>
+</section>
+
+<!--HOW IT WORKS-->
+<section class="work-process">
+    <h2>Process of Working</h2>
+    <div class="process-works">
+        <div class="step">
+            <h3>1.Set Projects</h3>
+            <p>Create a new project with your teammates.<br>
+			<strong>Extra Feature:</strong> Includes customizable templates and integration with Git.</p>
+        </div>
+
+        <div class="step">
+            <h3>2.Assign Tasks</h3>
+            <p>Assign tasks to members to monitor and track progress.<br>
+			<strong>Extra Feature:</strong> Supports priorities, deadlines, and automated reminders.</p>
+        </div>
+		
+        <div class="step">
+            <h3>3.Watch and Track</h3>
+            <p>Track the progress of all tasks in real-time.<br>
+			<strong>Extra Feature:</strong> Visual dashboards and metrics for insights.</p>
+        </div>
+
+        <div class="step">
+            <h3>4.Live Support</h3>
+            <p>Instant live communication with teammates remotely or onsite.<br>
+			<strong>Extra Feature:</strong> Video conferencing, screen sharing, chat history.</p>
+        </div>
+
+        <div class="step">
+            <h3>5.Structured Report & Documentation</h3>
+            <p>Analyze progress and generate structured reports.<br>
+			<strong>Extra Feature:</strong> PDF export, cloud storage integration, and audit trails.</p>
+        </div>
+
+    </div>
+</section>
+
+<!--WHO ITS FOR-->
+<section class="use-cases">
+    <h2>Who Is It For?</h2>
+    <div class="use-grid">
+        <div>
+            <h4><i class="fa-regular fa-circle-play"></i> Emerging Startups</h4>
+            <p>Handle deadlines and communicate instantly with team members.</p>
+        </div>
+
+        <div>
+            <h4><i class="fa-solid fa-people-group"></i> Agencies Managing Multiple Clients</h4>
+            <p>Connect, collaborate, and track progress efficiently for all clients.</p>
+        </div>
+
+        <div>
+            <h4><i class="fa-solid fa-house-laptop"></i> Remote Working Teams</h4>
+            <p>TeamFlow is a reliable SaaS tool for remote team collaboration.</p>
+        </div>
+    </div>
+</section>
+
+<!--REVIEWS-->
+<section class="testimonials">
+    <h2>From Our Community</h2>
+    <div class="review-grid">
+        <blockquote>"TeamFlow software improved our team productivity instantly."
+			<span>-- Ajaj, Team Lead</span>
+		</blockquote>
+		<blockquote>"As a remote team lead, this is the best tool I have found for keeping everyone aligned."
+			<span>-- Catherine, Co-Founder</span>
+		</blockquote>
+    </div>
+</section>
+
+<!--PLANS-->
+<section class="plan-pricing">
+    <h2>Choose Your Plan</h2>
+    <div class="plan-grid">
+        <div class="price-card">
+            <h3>Starter</h3>
+            <p>₹99/month</p>
+            <ul>
+                <li>*Manage 5 Tasks</li>
+                <li>*Engage 1 Live Project</li>
+                <li>*Limited Customer Support</li>
+            </ul>
+            <button onclick="choosePlan('Starter')">Starter</button>
+        </div>
+
+        <div class="price-card popular">
+            <span class="badge">Popular</span>
+            <h3>Pro</h3>
+            <p>₹499/month</p>
+            <ul>
+                <li>*Unlimited Tasks</li>
+                <li>*Unlimited Projects</li>
+                <li>*Unlimited Customer Support</li>
+                <li>*Time Tracking</li>
+            </ul>
+            <button onclick="choosePlan('Pro')">Pro</button>
+        </div>
+
+        <div class="price-card">
+            <h3>Enterprise</h3>
+            <p>₹999/month</p>
+            <ul>
+                <li>*Advanced Security</li>
+                <li>*Custom Integrations</li>
+                <li>*Priority Support</li>
+                <li>*Global Connection</li>
+            </ul>
+            <button onclick="choosePlan('Enterprise')">Enterprise</button>
+        </div>
+    </div>
+</section>
+
+<!--CONTACT-->
+<section class="contact">
+    <h2>Contact Us</h2>
+	<p>Website: 
+		<a href="https://www.teamflow.com" target="_blank" rel="noopener">www.teamflow.com</a>
+	</p>
+
+    <p>Email: 
+		<a href="mailto:info@teamflow.com">info@teamflow.com</a>
+	</p>
+
+    <p>Phone: 
+		<a href="tel:+911234567890">+91-1234567890</a>
+	</p>
+
+</section>
+
+<footer>
+    <p>@ 2026 TeamFlow. All rights reserved</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
